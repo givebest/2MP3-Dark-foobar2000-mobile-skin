@@ -29,7 +29,7 @@ Base resolution: 4000px on the long edge.
 
 ### iOS
 
-1. Download the [2MP3.Dark.v1.fbskin](release/2MP3.Dark.v1.fbskin) file
+1. Download the [2MP3.Dark.v1.fbskin](build/2MP3.Dark.v1.fbskin) file
 2. Transfer to device via **iTunes / Finder → foobar2000 → File Sharing**, or open the file directly from Files / Mail / Safari to share to foobar2000
 3. In foobar2000: **Settings → Choose Skin** → select **2MP3 Dark** → Apply
 
