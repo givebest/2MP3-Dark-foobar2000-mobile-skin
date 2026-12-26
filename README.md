@@ -2,7 +2,7 @@
 
 A black playback screen for foobar2000 on [iOS and iPadOS](https://www.foobar2000.org/ios) and [Android](https://www.foobar2000.org/android).
 
-[Download 2MP3 Dark v1.2](build/2MP3.Dark.v1.2.fbskin) · [Previous version (v1.1)](build/2MP3.Dark.v1.1.fbskin)
+[Download 2MP3 Dark v1.2](https://github.com/givebest/2MP3-Dark-foobar2000-mobile-skin/releases/download/v1.2/2MP3.Dark.v1.2.fbskin) · [Previous version (v1.1)](build/2MP3.Dark.v1.1.fbskin)
 
 <p>
   <img src="screenshots/portrait.png" width="31%" alt="2MP3 Dark player in portrait">
